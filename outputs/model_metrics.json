@@ -1,0 +1,15 @@
+{
+  "baseline_accuracy":0.66568,
+  "accuracy":0.76212,
+  "roc_auc":0.7365175873,
+  "precision_churn":0.7747803299,
+  "recall_churn":0.9060209109,
+  "brier_score":0.1767481237,
+  "mean_predicted_probability_test":0.668134634,
+  "actual_churn_rate_test":0.66568,
+  "cv_roc_auc_mean":0.7400470013,
+  "cv_roc_auc_std":0.0024587418,
+  "records":100000.0,
+  "distinct_customer_ids":73194.0,
+  "actual_churn_rate":0.66569
+}

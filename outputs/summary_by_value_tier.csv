@@ -1,0 +1,4 @@
+Value_Tier,Records,Actual_Churn_Rate,Mean_Predicted_Probability,Share_of_Records
+Low,25000,0.79184,0.8120522840000001,0.25
+Medium,50000,0.75668,0.74437848,0.5
+High,25000,0.35756,0.361944084,0.25
